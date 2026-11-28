@@ -44,4 +44,8 @@ Through ongoing volunteer work supporting a nonprofit educational organization, 
 
 ## Connect
 
-**[Résumé — Updated Nov 2026: AI Workflows & Quality Assuran](Glenda_Delenstarr_Resume.pdf)** | **[LinkedIn](https://www.linkedin.com/in/glenda-delenstarr/)**
+**[Résumé — Updated Nov 2026: AI Workflows & Quality Assurance](Glenda_Delenstarr_Resume.pdf)**
+
+**[Professional Snapshot — One-page overview](Glenda_Delenstarr_Professional_Snapshot.pdf)**
+
+**[LinkedIn](https://www.linkedin.com/in/glenda-delenstarr/)**

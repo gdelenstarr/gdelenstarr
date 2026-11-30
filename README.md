@@ -2,11 +2,13 @@
 
 ## Data Analytics Portfolio
 
-**Performance Analytics | Program Evaluation | Data Quality | Decision Support**
+**Performance Analytics | Analytics Engineering | Program Evaluation | Data Quality | Decision Support**
 
 *I turn messy data into usable decision tools.*
 
 I specialize in building clear, reliable analytical resources for complex and regulated environments, with an emphasis on trustworthy metrics, data validation, reproducible workflows, and decision support.
+
+My experience bridges **data analysis and analytics engineering**, establishing reliable data foundations, consistent metric definitions, and reusable analytical workflows that support defensible decision-making.
 
 My analytical practice also encompasses human-directed, AI-assisted workflow development, integrating iterative prompt engineering, systematic output evaluation, and quality-control protocols to ensure accuracy, fidelity to source material, and reproducibility.
 
@@ -24,6 +26,17 @@ An architecture-first Excel project demonstrating a structured, reproducible app
 - pivot analysis and decision-ready reporting
 
 **[View the Excel Data Quality & Reporting project](https://github.com/gdelenstarr/grocery-data-qc-analysis)**
+
+## Analytics Engineering & Reusable Workflows
+
+My analytical experience includes:
+
+- data harmonization through crosswalks across disparate information sources
+- KPI definition, reconciliation, and metric standardization
+- reusable analytical workflows using SQL, Excel, and Tableau Prep
+- repeatable data transformations
+- data quality assessment and anomaly detection
+- audit-ready documentation and traceability
 
 ## AI-Assisted Workflow Development & Quality Assurance
 
@@ -44,7 +57,7 @@ Through ongoing volunteer work supporting a nonprofit educational organization, 
 
 ## Connect
 
-**[Résumé — Updated Nov 2026: AI Workflows & Quality Assurance](Glenda_Delenstarr_Resume.pdf)**
+**[Résumé — Updated Nov 2026: Analytics Engineering & AI Workflows](Glenda_Delenstarr_Resume.pdf)**
 
 **[Professional Snapshot — One-page overview](Glenda_Delenstarr_Professional_Snapshot.pdf)**
 
